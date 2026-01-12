@@ -526,22 +526,104 @@ mark.search-hit {
 }
 
 @media (max-width: 768px) {
+  .header {
+    padding: 1rem 0rem;
+    font-size: 10px;
+  }
+
+  .header-content {
+    margin-left: 20px;
+    flex-direction: row;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .search {
+    max-width: 500px;
+  }
   .course_grid_container {
     padding: 0 1rem;
   }
 
   .faq-title {
-    font-size: 1.75rem;
+    font-size: 1.2rem;
+  }
+
+  .flip-card {
+    width: 200px;
+    height: 200px;
+  }
+
+  .search-subtitle {
+    font-size: 18px;
+  }
+
+  .course_grid_container .portfolio_classic_grid_wrapper .card__img {
+    height: 0px;
+  }
+
+  .course_grid_container .portfolio_classic_grid_wrapper .card__title {
+    margin-bottom: 10px;
+    font-size: 13px;
+  }
+
+  .flip-card.is-flipped .flip-card-back .card__info {
+    padding: 8px;
   }
 
   .flip-card-inner {
-    padding: 1rem 1.25rem;
-    font-size: 1.1rem;
+    font-size: 10px;
   }
 
-  .faq-item,
-  .info-item {
-    padding: 1rem;
+  .course_grid_container .portfolio_classic_grid_wrapper .card__price {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .course_grid_container .portfolio_classic_grid_wrapper .card__price svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+  }
+
+  .faq-question {
+    font-size: 10px;
+  }
+
+  .card-footer {
+    display: flex;
+    justify-content: center;
+  }
+  /* BUTTON BACK */
+  .btn-back {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    padding: 5px 0px;
+    font-size: 10px;
+  }
+
+  .footer-copyright-text {
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 2px;
+  }
+
+  .floating_btn {
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    width: 100px;
+    height: 100px;
+  }
+
+  .contact_icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .text_icon {
+    font-size: 10px;
   }
 }
 
@@ -572,58 +654,101 @@ mark.search-hit {
   }
 }
 
+/* DONE */
 @media (max-width: 480px) {
   .header {
     padding: 1rem 1.5rem;
+    font-size: 10px;
   }
 
   .header-content {
-    flex-direction: column;
+    flex-direction: row;
     text-align: center;
     gap: 0.5rem;
   }
 
   .search {
-    display: flex;
-    width: 100%;
-    max-width: 600px; /* sesuaikan */
-    margin: 0 auto; /* biar ke tengah */
+    flex-wrap: wrap;
+  }
+
+  .search-subtitle {
+    font-size: 18px;
   }
 
   .search input {
-    flex: 1; /* input ngisi sisa space */
-    padding: 12px;
-    font-size: 16px;
-    border: 1px solid #ccc;
-    border-radius: 8px 0 0 8px;
-    outline: none;
+    padding: 2px;
+    font-size: 14px;
   }
 
   .search button {
-    padding: 12px 20px;
-    font-size: 16px;
-    border: none;
-    background: #0d6efd;
-    color: white;
-    cursor: pointer;
-    border-radius: 0 8px 8px 0;
-    white-space: nowrap; /* cegah teks turun */
+    width: 100%;
+    margin-top: 8px;
   }
 
   .faq-title {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
+    margin-top: 30px;
+    margin-bottom: 30px;
   }
 
   .faq-title::after {
     width: 60px;
   }
 
+  .flip-card {
+    width: 280px;
+    height: 300px;
+  }
+
+  .course_grid_container .portfolio_classic_grid_wrapper .card__title {
+    margin-bottom: 30px;
+    font-size: 18px;
+  }
+
   .flip-card.is-flipped .flip-card-back .card__info {
-    padding: 12px;
+    padding: 10px;
   }
 
   .flip-card-inner {
-    padding: 0.75rem 1rem;
-    font-size: 1rem;
+    padding: 0.2rem 0rem;
+    font-size: 12px;
+  }
+
+  .course_grid_container .portfolio_classic_grid_wrapper .card__price {
+    bottom: 30px;
+    right: 30px;
+  }
+
+  .course_grid_container .portfolio_classic_grid_wrapper .card__price svg {
+    width: 30px;
+    height: 30px;
+    display: block;
+  }
+
+  .faq-question .faq-answer {
+    font-size: 14px;
+  }
+
+  .footer-copyright-text {
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 2px;
+  }
+
+  .floating_btn {
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    width: 100px;
+    height: 100px;
+  }
+
+  .contact_icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .text_icon {
+    font-size: 10px;
   }
 }
